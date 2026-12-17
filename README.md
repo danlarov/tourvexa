@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/danlarov/tourvexa/releases/latest/download/tourvexa.zip"><img src="https://img.shields.io/badge/Download-Theme%20tourvexa.zip-2ea44f?style=for-the-badge&logo=wordpress" alt="Download theme"></a>
+  <a href="https://github.com/danlarov/tourvexa/releases/latest/download/tourvexa-toolkit.zip"><img src="https://img.shields.io/badge/Download-Plugin%20tourvexa--toolkit.zip-2ea44f?style=for-the-badge&logo=wordpress" alt="Download plugin"></a>
+</p>
+
+<p align="center">
   <a href="https://ko-fi.com/danlarin"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
 </p>
 
@@ -70,7 +75,7 @@ If you find this project useful, you can support its development with a [donatio
 
 ### Tools for visitors
 - Search with tabs for tours, hotels, flights and destinations, plus filters and sorting.
-- **Map with markers** (Leaflet + OpenStreetMap).
+- **Map page** with search, type and price filters, coloured icon markers, clusters, photo popups and a live "In this area" list (Leaflet + OpenStreetMap).
 - Favorites and comparison, currency converter and switcher, visa checker, weather by month.
 
 ### Design and editing
@@ -91,7 +96,14 @@ If you find this project useful, you can support its development with a [donatio
 
 ## Download
 
-Latest versions: **Tourvexa theme 1.0.6** and **Tourvexa Toolkit plugin 1.4.3**. Download both zip files from the [Releases](../../releases) page.
+Latest versions: **Tourvexa theme 1.0.6** and **Tourvexa Toolkit plugin 1.4.4**. You need both files:
+
+- **Theme:** [tourvexa.zip](https://github.com/danlarov/tourvexa/releases/latest/download/tourvexa.zip)
+- **Plugin:** [tourvexa-toolkit.zip](https://github.com/danlarov/tourvexa/releases/latest/download/tourvexa-toolkit.zip)
+
+All versions are on the [Releases](https://github.com/danlarov/tourvexa/releases) page.
+
+> Please do not use the green **Code > Download ZIP** button: it downloads this page (README and screenshots), not the theme and plugin.
 
 ---
 
